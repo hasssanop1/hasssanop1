@@ -1,8 +1,4 @@
-![Uploading hasssanop1-gitfut.png…]()
-<!-- HEADER BANNER & TYPING ANIMATION -->
-<div align="center">
-  <!-- Thin, modern divider -->
-  <img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/palette/macchiato.png" width="100%" height="3px" />
+
   <br />
   
   <h1>👋 Hi, I'm Hassan Usman</h1>
